@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Snake Evolution</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>SNAKE <span>EVOLUTION</span></h1>
+    <p>Welcome to the Ultimate Snake Game</p>
+
+    <div id="menu">
+        <h2>Select Level</h2>
+        <button onclick="startGame('easy')">Easy</button>
+        <button onclick="startGame('medium')">Medium</button>
+        <button onclick="startGame('hard')">Hard</button>
+    </div>
+
+    <div class="score">
+        Score: <span id="score">0</span>
+        &nbsp; Best: <span id="best">0</span>
+    </div>
+
+    <canvas id="game" width="600" height="400"></canvas>
+
+    <p id="message">Choose a level to start!</p>
+
+    <button onclick="pauseGame()">Pause</button>
+    <button onclick="restartGame()">Restart</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
